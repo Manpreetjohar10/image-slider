@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Branded Image Slider with Captions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slider-container" id="slider">
+
+    <div class="overlay">
+      <h1>Unified Mentor</h1>
+      <p>Learn • Build • Grow</p>
+    </div>
+
+    <button class="nav-btn prev" onclick="prevImage()">&#10094;</button>
+    <img id="slider-image" src="" alt="slider">
+    <div class="caption" id="caption"></div>
+    <button class="nav-btn next" onclick="nextImage()">&#10095;</button>
+
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
